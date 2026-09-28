@@ -1,5 +1,10 @@
 # Anime Girls — OpenPeon Sound Pack
 
+<!-- links:start -->
+[![Support me on Ko-fi](https://malura.de/assets/badge/kofi.svg)](https://malura.de/go/kofi?ref=openpeon-anime-girls)
+[![Check out my page](https://malura.de/assets/badge/malura.svg)](https://malura.de/go/site?ref=openpeon-anime-girls)
+<!-- links:end -->
+
 Cute anime girl voice clips as coding event notifications for
 [peon-ping](https://github.com/PeonPing/peon-ping) (CESP v1.0).
 
