@@ -3,6 +3,7 @@
 <!-- links:start -->
 [![Support me on Ko-fi](https://malura.de/assets/badge/kofi.svg)](https://malura.de/go/kofi?ref=openpeon-anime-girls)
 [![Check out my page](https://malura.de/assets/badge/malura.svg)](https://malura.de/go/site?ref=openpeon-anime-girls)
+[![Join the Discord](https://malura.de/assets/badge/discord.svg)](https://malura.de/go/discord?ref=openpeon-anime-girls)
 <!-- links:end -->
 
 Cute anime girl voice clips as coding event notifications for
@@ -20,6 +21,8 @@ Or locally from a clone:
 ```bash
 peon packs install-local ./anime-girls
 ```
+
+Bugs, questions, ideas: come to the [Discord](https://malura.de/go/discord?ref=openpeon-anime-girls).
 
 ## Events
 
